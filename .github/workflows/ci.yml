@@ -32,7 +32,7 @@ jobs:
         run: echo "${{ secrets.DOCKERHUB_PASSWORD }}" | docker login -u "${{ secrets.DOCKERHUB_USERNAME }}" --password-stdin
 
       - name: Build Docker Image
-        run: docker build -t ShasankaDas/MLOPS_Test:latest .
+        run: docker build -t shasankashekhardas204/MLOPS_Test:latest .
 
       - name: Push Docker Image
-        run: docker push ShasankaDas/MLOPS_Test:latest
+        run: docker push shasankashekhardas204/MLOPS_Test:latest
