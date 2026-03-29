@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 models/model.pkl
 models/prediction_output.csv
+logs/
+data/raw/
+data/processed/
+mlruns/
